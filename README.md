@@ -19,4 +19,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3842-toggle-light-bulbs](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
+## Math
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3894-traffic-signal-color](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 <!---LeetCode Topics End-->
