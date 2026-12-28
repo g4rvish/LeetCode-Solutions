@@ -6,10 +6,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1207-unique-number-of-occurrences](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1207-unique-number-of-occurrences](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
