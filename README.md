@@ -7,12 +7,14 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1207-unique-number-of-occurrences](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0264-ugly-number-ii](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0264-ugly-number-ii/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
@@ -32,6 +34,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -45,4 +48,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0151-reverse-words-in-a-string](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 <!---LeetCode Topics End-->
