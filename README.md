@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0605-can-place-flowers](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
@@ -53,4 +54,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0605-can-place-flowers](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 <!---LeetCode Topics End-->
