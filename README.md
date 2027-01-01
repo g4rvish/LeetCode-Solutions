@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0605-can-place-flowers](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0605-can-place-flowers/) | Easy |
 | [1207-unique-number-of-occurrences](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -13,6 +14,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0264-ugly-number-ii](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0264-ugly-number-ii/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
@@ -20,6 +22,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0049-group-anagrams](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Simulation
 | Problem Name | Difficulty |
@@ -35,6 +38,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0008-string-to-integer-atoi](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
+| [0049-group-anagrams](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
 | [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
