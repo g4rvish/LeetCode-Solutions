@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0264-ugly-number-ii](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0264-ugly-number-ii/) | Medium |
 | [1207-unique-number-of-occurrences](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1207-unique-number-of-occurrences/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 ## Sorting
@@ -40,6 +41,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0008-string-to-integer-atoi](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0008-string-to-integer-atoi/) | Medium |
 | [0049-group-anagrams](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0151-reverse-words-in-a-string](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/0151-reverse-words-in-a-string/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [3894-traffic-signal-color](https://github.com/garvishtandon/LeetCode-Solutions/tree/main/3894-traffic-signal-color/) | Easy |
 ## Dynamic Programming
